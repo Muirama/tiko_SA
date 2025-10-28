@@ -27,12 +27,12 @@ code {
 
 /* Sélection de texte personnalisée */
 ::selection {
-  background-color: #7FD97D;
+  background-color: #10ADF0;
   color: white;
 }
 
 ::-moz-selection {
-  background-color: #7FD97D;
+  background-color: #10ADF0;
   color: white;
 }
 
@@ -46,10 +46,10 @@ code {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #7FD97D, #87CEEB);
+  background: linear-gradient(135deg, #10ADF0, #0BB957);
   border-radius: 6px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #6BC969, #6FB8D8);
+  background: linear-gradient(135deg, #0E9AD6, #099E4A);
 }

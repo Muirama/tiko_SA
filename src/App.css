@@ -1,10 +1,11 @@
 /* Variables de couleurs - Thème Tiko */
 :root {
-  --vert-clair: #7FD97D;
-  --vert-pastel: #A8E6A3;
-  --bleu-ciel: #87CEEB;
-  --bleu-clair: #B0D8F0;
-  --blanc: #FFFFFF;
+  --bleu-tiko: #10ADF0;
+  --bleu-hover: #0E9AD6;
+  --vert-tiko: #0BB957;
+  --vert-hover: #099E4A;
+  --blanc-tiko: #F6FDF5;
+  --blanc-pur: #FFFFFF;
   --gris-clair: #F5F5F5;
   --gris-moyen: #E0E0E0;
   --texte-fonce: #2C3E50;
@@ -22,6 +23,7 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   color: var(--texte-fonce);
   line-height: 1.6;
+  background-color: var(--blanc-tiko);
 }
 
 .container {
@@ -32,7 +34,7 @@
 
 /* Header */
 .header {
-  background: linear-gradient(135deg, var(--vert-clair) 0%, var(--bleu-ciel) 100%);
+  background: linear-gradient(135deg, var(--bleu-tiko) 0%, var(--vert-tiko) 100%);
   color: white;
   padding: 1rem 0;
   position: sticky;
@@ -82,7 +84,7 @@
 
 /* Section Hero */
 .hero {
-  background: linear-gradient(135deg, var(--bleu-ciel) 0%, var(--vert-pastel) 100%);
+  background: linear-gradient(135deg, var(--bleu-tiko) 0%, var(--vert-tiko) 100%);
   color: white;
   padding: 8rem 2rem;
   text-align: center;
@@ -131,7 +133,7 @@
 
 .cta-button {
   background: white;
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
   border: none;
   padding: 1rem 2.5rem;
   font-size: 1.1rem;
@@ -146,20 +148,21 @@
 .cta-button:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 20px rgba(0,0,0,0.3);
-  background: var(--gris-clair);
+  background: var(--blanc-tiko);
+  color: var(--vert-tiko);
 }
 
 /* Section À propos */
 .about {
   padding: 5rem 2rem;
-  background: var(--blanc);
+  background: var(--blanc-tiko);
 }
 
 .section-title {
   text-align: center;
   font-size: 2.5rem;
   margin-bottom: 1rem;
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
   position: relative;
   padding-bottom: 1rem;
 }
@@ -172,7 +175,7 @@
   transform: translateX(-50%);
   width: 80px;
   height: 4px;
-  background: linear-gradient(90deg, var(--vert-clair), var(--bleu-ciel));
+  background: linear-gradient(90deg, var(--bleu-tiko), var(--vert-tiko));
   border-radius: 2px;
 }
 
@@ -185,7 +188,7 @@
 }
 
 .about-text h3 {
-  color: var(--bleu-ciel);
+  color: var(--vert-tiko);
   font-size: 1.5rem;
   margin: 2rem 0 1rem;
 }
@@ -209,14 +212,14 @@
   padding: 0.7rem 0;
   color: var(--texte-gris);
   font-size: 1.1rem;
-  border-left: 3px solid var(--vert-clair);
+  border-left: 3px solid var(--vert-tiko);
   padding-left: 1rem;
   margin-bottom: 0.5rem;
   transition: all 0.3s ease;
 }
 
 .values-list li:hover {
-  border-left-color: var(--bleu-ciel);
+  border-left-color: var(--bleu-tiko);
   transform: translateX(5px);
   background: var(--gris-clair);
 }
@@ -230,7 +233,7 @@
 .image-placeholder {
   width: 100%;
   aspect-ratio: 1;
-  background: linear-gradient(135deg, var(--vert-pastel) 0%, var(--bleu-clair) 100%);
+  background: linear-gradient(135deg, var(--bleu-tiko) 0%, var(--vert-tiko) 100%);
   border-radius: 20px;
   display: flex;
   flex-direction: column;
@@ -285,11 +288,11 @@
   text-align: center;
   box-shadow: 0 5px 15px rgba(0,0,0,0.08);
   transition: all 0.3s ease;
-  border-top: 4px solid var(--vert-clair);
+  border-top: 4px solid var(--bleu-tiko);
 }
 
 .product-card:nth-child(even) {
-  border-top-color: var(--bleu-ciel);
+  border-top-color: var(--vert-tiko);
 }
 
 .product-card:hover {
@@ -304,13 +307,13 @@
 }
 
 .product-card h3 {
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
   font-size: 1.5rem;
   margin-bottom: 1rem;
 }
 
 .product-card:nth-child(even) h3 {
-  color: var(--bleu-ciel);
+  color: var(--vert-tiko);
 }
 
 .product-card p {
@@ -321,7 +324,7 @@
 /* Section Contact */
 .contact {
   padding: 5rem 2rem;
-  background: linear-gradient(135deg, var(--vert-pastel) 0%, var(--bleu-clair) 100%);
+  background: linear-gradient(135deg, var(--bleu-tiko) 0%, var(--vert-tiko) 100%);
 }
 
 .contact .section-title {
@@ -364,7 +367,7 @@
 }
 
 .info-item h4 {
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
   margin-bottom: 0.5rem;
   font-size: 1.2rem;
 }
@@ -389,13 +392,13 @@
 }
 
 .footer-section h3 {
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
   margin-bottom: 1rem;
   font-size: 1.5rem;
 }
 
 .footer-section h4 {
-  color: var(--bleu-ciel);
+  color: var(--vert-tiko);
   margin-bottom: 1rem;
   font-size: 1.2rem;
 }
@@ -420,7 +423,7 @@
 }
 
 .footer-section ul li a:hover {
-  color: var(--vert-clair);
+  color: var(--bleu-tiko);
 }
 
 .social-links {
@@ -437,7 +440,7 @@
 }
 
 .social-link:hover {
-  color: var(--bleu-ciel);
+  color: var(--vert-tiko);
   padding-left: 10px;
 }
 
