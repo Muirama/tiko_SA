@@ -39,6 +39,29 @@ function Products() {
         <p className="section-subtitle">
           Une gamme variée de produits laitiers et alimentaires pour tous les goûts
         </p>
+
+        {/* Produit Vedette - Classiko */}
+        <div className="featured-product">
+          <div className="featured-content">
+            <div className="featured-text">
+              <span className="featured-badge">⭐ Produit Vedette</span>
+              <h3>Classiko</h3>
+              <p className="featured-description">
+                Notre boisson lactée signature, appréciée par toute la famille malgache. 
+                Classiko allie tradition et qualité pour vous offrir une expérience gustative unique.
+              </p>
+              <ul className="featured-benefits">
+                <li>✓ Riche en calcium</li>
+                <li>✓ Saveur authentique</li>
+                <li>✓ 100% naturel</li>
+              </ul>
+            </div>
+            <div className="featured-image">
+              <img src="/classiko.jpg" alt="Classiko - Boisson lactée TIKO" className="product-featured-img" />
+            </div>
+          </div>
+        </div>
+
         <div className="products-grid">
           {products.map((product, index) => (
             <div key={index} className="product-card">

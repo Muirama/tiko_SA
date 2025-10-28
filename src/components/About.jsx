@@ -25,10 +25,7 @@ function About() {
             </ul>
           </div>
           <div className="about-image">
-            <div className="image-placeholder">
-              <span>🏭</span>
-              <p>Notre entreprise</p>
-            </div>
+            <img src="/tiko_qg.jpg" alt="Siège TIKO SA" className="about-img" />
           </div>
         </div>
       </div>

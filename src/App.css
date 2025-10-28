@@ -49,6 +49,32 @@
   align-items: center;
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-image {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.logo-image:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
 .logo h1 {
   font-size: 2rem;
   font-weight: bold;
@@ -90,6 +116,37 @@
   text-align: center;
   position: relative;
   overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+.hero-logo-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  object-fit: contain;
+  opacity: 0.08;
+  filter: brightness(2);
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -52%) scale(1.05);
+  }
 }
 
 .hero::before {
@@ -230,6 +287,21 @@
   justify-content: center;
 }
 
+.about-img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  object-fit: cover;
+  max-height: 500px;
+}
+
+.about-img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
 .image-placeholder {
   width: 100%;
   aspect-ratio: 1;
@@ -272,6 +344,101 @@
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
+}
+
+/* Produit Vedette - Classiko */
+.featured-product {
+  background: linear-gradient(135deg, var(--bleu-tiko) 0%, var(--vert-tiko) 100%);
+  border-radius: 25px;
+  padding: 3rem;
+  margin: 3rem 0 4rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.featured-product::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.featured-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.featured-text {
+  color: white;
+}
+
+.featured-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.featured-text h3 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.featured-description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+}
+
+.featured-benefits {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.featured-benefits li {
+  font-size: 1.1rem;
+  padding: 0.5rem 0;
+  opacity: 0.9;
+}
+
+.featured-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-featured-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+  background: white;
+  padding: 1rem;
+}
+
+.product-featured-img:hover {
+  transform: scale(1.05) rotate(-2deg);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.4);
 }
 
 .products-grid {
@@ -481,6 +648,15 @@
     gap: 1rem;
   }
 
+  .logo-image {
+    width: 50px;
+    height: 50px;
+  }
+
+  .logo h1 {
+    font-size: 1.5rem;
+  }
+
   .nav {
     flex-wrap: wrap;
     justify-content: center;
@@ -489,6 +665,11 @@
 
   .hero {
     padding: 4rem 1rem;
+  }
+
+  .hero-logo-bg {
+    width: 300px;
+    height: 300px;
   }
 
   .hero-title {
@@ -501,6 +682,22 @@
 
   .about-content {
     grid-template-columns: 1fr;
+  }
+
+  .about-img {
+    max-height: 350px;
+  }
+
+  .featured-content {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-text h3 {
+    font-size: 2rem;
+  }
+
+  .product-featured-img {
+    max-width: 300px;
   }
 
   .products-grid {

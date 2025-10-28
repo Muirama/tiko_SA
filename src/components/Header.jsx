@@ -3,8 +3,11 @@ function Header() {
     <header className="header">
       <div className="container">
         <div className="logo">
-          <h1>TIKO SA</h1>
-          <p className="tagline">Depuis 1968</p>
+          <img src="/logo.jpg" alt="Logo TIKO" className="logo-image" />
+          <div className="logo-text">
+            <h1>TIKO SA</h1>
+            <p className="tagline">Depuis 1968</p>
+          </div>
         </div>
         <nav className="nav">
           <a href="#accueil">Accueil</a>
