@@ -1,0 +1,42 @@
+/* Variables globales - Couleurs Tiko */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+:root {
+  --blue: #10adf0;
+  --green: #0bb957;
+  --white: #ffffff;
+  --gray-light: #f6f9fb;
+  --gray-dark: #444;
+}
+
+/* Reset global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: var(--gray-light);
+  color: var(--gray-dark);
+}
+
+/* Styles de titres globaux */
+.section-title {
+  font-size: 2rem;
+  text-align: center;
+  color: var(--green);
+  margin-bottom: 1.5rem;
+}
+
+.section-title span {
+  color: var(--blue);
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  opacity: 0.8;
+}

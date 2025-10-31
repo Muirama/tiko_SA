@@ -1,3 +1,5 @@
+import '../styles/Products.css';
+
 function Products() {
   const products = [
     {
