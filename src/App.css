@@ -408,137 +408,135 @@ body {
   }
 }
 
-/* ---------- FOOTER ---------- */
+/* ---------- FOOTER COMPACT ---------- */
 .footer {
-  background: linear-gradient(135deg, #0bb957 0%, #10adf0 100%);
+  background: linear-gradient(135deg, #0bb957, #10adf0);
   color: white;
-  padding: 60px 20px 30px;
   font-family: "Poppins", sans-serif;
-  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px 20px 20px;
 }
 
 .footer-content {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 40px;
-  max-width: 1200px;
-  margin: 0 auto 30px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto 20px;
 }
 
 .footer-section h3 {
-  font-size: 1.6rem;
-  margin-bottom: 10px;
+  margin: 0;
+  font-size: 1.4rem;
 }
 
 .footer-section h4 {
-  font-size: 1.2rem;
-  margin-bottom: 15px;
-  color: #ffffff;
-  position: relative;
-}
-
-.footer-section h4::after {
-  content: "";
-  position: absolute;
-  width: 40px;
-  height: 3px;
-  background: white;
-  bottom: -5px;
-  left: 0;
-  border-radius: 2px;
-}
-
-.footer-section h5 {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
   color: #fff;
 }
 
 .footer-section p {
-  color: #f3f3f3;
-  font-size: 0.95rem;
-  line-height: 1.6;
+  color: #f5f5f5;
+  font-size: 0.9rem;
+  margin-top: 6px;
 }
 
+/* Liens */
 .footer-section ul {
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 .footer-section ul li {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .footer-section ul li a {
   color: #ffffff;
   text-decoration: none;
-  transition: 0.3s ease;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
 }
 
 .footer-section ul li a:hover {
   color: #dffcff;
-  text-decoration: underline;
 }
 
-/* Bloc contact intégré */
-.contact-info .info-item {
+/* Contact compact */
+.contact-info ul {
   display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 12px;
+  flex-direction: column;
+  gap: 6px;
 }
 
-.contact-info .info-icon {
-  font-size: 1.4rem;
-  line-height: 1;
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #f2fef7;
+  line-height: 1.2;
 }
 
-.contact-info p {
-  margin: 2px 0;
-  color: #e9f9f2;
+.info-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  color: #f8f8f8;
 }
 
-/* Liens sociaux */
+/* Social links */
 .social-links {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .social-link {
   color: white;
+  font-size: 0.9rem;
   text-decoration: none;
-  font-weight: 500;
   transition: all 0.3s ease;
 }
 
 .social-link:hover {
-  color: #fdfdfd;
-  transform: translateX(5px);
+  color: #dffcff;
+  transform: translateX(4px);
 }
 
-/* Logo et bas de page */
+/* Logo */
 .footer-logo {
-  width: 60px;
-  height: 60px;
+  width: 55px;
+  height: 55px;
   border-radius: 50%;
-  margin-bottom: 10px;
   border: 2px solid white;
   object-fit: cover;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  margin-bottom: 8px;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
 }
 
+/* Bottom */
 .footer-bottom {
   text-align: center;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   color: #e8f8ef;
   border-top: 1px solid rgba(255, 255, 255, 0.3);
-  padding-top: 15px;
+  padding-top: 10px;
+  opacity: 0.9;
 }
 
-/* Effet subtil de vague de lait */
-.footer:hover {
-  background: linear-gradient(135deg, #0ac158 0%, #1ab8ff 100%);
-  transition: background 0.6s ease;
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-content {
+    gap: 20px;
+  }
+  .footer-section {
+    text-align: center;
+  }
+  .contact-info ul {
+    align-items: center;
+  }
 }
